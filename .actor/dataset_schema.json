@@ -1,0 +1,38 @@
+{
+  "actorSpecification": 1,
+  "fields": {},
+  "views": {
+    "overview": {
+      "title": "Brazil CNPJ & Reference Intelligence Overview",
+      "transformation": {
+        "fields": [
+          "record_type",
+          "cnpj",
+          "razao_social",
+          "situacao_cadastral",
+          "municipio",
+          "uf",
+          "capital_social",
+          "cnae_fiscal_descricao",
+          "qsa_count",
+          "source_url"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "record_type": { "label": "Type", "format": "text" },
+          "cnpj": { "label": "CNPJ", "format": "text" },
+          "razao_social": { "label": "Legal Name / Entity", "format": "text" },
+          "situacao_cadastral": { "label": "Status", "format": "text" },
+          "municipio": { "label": "City", "format": "text" },
+          "uf": { "label": "UF", "format": "text" },
+          "capital_social": { "label": "Share Capital (BRL)", "format": "number" },
+          "cnae_fiscal_descricao": { "label": "Primary CNAE", "format": "text" },
+          "qsa_count": { "label": "Partners (QSA)", "format": "number" },
+          "source_url": { "label": "API Source", "format": "link" }
+        }
+      }
+    }
+  }
+}
